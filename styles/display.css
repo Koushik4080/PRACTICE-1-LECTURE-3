@@ -1,0 +1,13 @@
+article{
+    background-color: rgb(174, 143, 203);
+}
+h2{
+    text-align: center;
+}
+#second-article{
+    display: none;
+    visibility: hidden;
+}
+span{
+    color: red;
+}
